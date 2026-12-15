@@ -1,0 +1,4 @@
+budget_band,movie_count,avg_rating,budget_musd,revenue_musd,roi
+High (100M+),103,6.639,14760.8,40170.6,1.721
+Low (<30M),199,6.325,3393.6,8554.8,1.521
+Mid (30-100M),290,6.676,16730.1,44378.3,1.653

@@ -1,0 +1,7 @@
+-- Table name: movies_clean. Create each with Modeling > New measure.
+Movie Count = COUNTROWS(movies_clean)
+Avg Rating = AVERAGE(movies_clean[rating])
+Revenue = SUM(movies_clean[revenue_musd])
+Budget = SUM(movies_clean[budget_musd])
+ROI = DIVIDE([Revenue] - [Budget], [Budget])
+Top Genre = MAXX(TOPN(1, VALUES(movies_clean[genre]), [Revenue], DESC), movies_clean[genre])
